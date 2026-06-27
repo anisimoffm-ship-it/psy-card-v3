@@ -1,0 +1,21 @@
+{
+  "name": "Спокойный день",
+  "short_name": "Спокойный день",
+  "description": "Приложение для ежедневной самоподдержки и КПТ-практик",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FBFC",
+  "theme_color": "#25A9C8",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
